@@ -7,6 +7,7 @@ export default defineConfig(() => ({
   server: {
     host: "::",
     port: 8080,
+    allowedHosts: ["d-tech-solutions-portfolio-website.onrender.com"],
     hmr: {
       overlay: false,
     },
